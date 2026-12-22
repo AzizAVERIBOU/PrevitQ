@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Qualité et tests
+pytest
+ruff

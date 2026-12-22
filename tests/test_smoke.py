@@ -14,6 +14,7 @@ def test_project_structure():
         "src",
         "requirements.txt",
         "requirements-dev.txt",
+        "requirements-lock.txt",
     ]
     for name in expected:
         assert (ROOT / name).exists(), f"Élément manquant : {name}"

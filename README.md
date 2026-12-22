@@ -20,6 +20,7 @@ PrevitQ/
 ├── tests/               # Tests automatisés
 ├── requirements.txt
 ├── requirements-dev.txt
+├── requirements-lock.txt
 ├── .gitignore
 └── README.md
 ```
@@ -59,6 +60,13 @@ Pour développer et lancer les tests :
 pip install -r requirements-dev.txt
 pytest -q
 ruff check src tests
+```
+
+Le pipeline CI installe les versions verrouillées de `requirements-lock.txt`. Pour régénérer ce fichier sous Linux avec Python 3.12 :
+
+```bash
+pip install pip-tools
+pip-compile --generate-hashes --allow-unsafe --output-file requirements-lock.txt requirements-dev.txt
 ```
 
 ## Données

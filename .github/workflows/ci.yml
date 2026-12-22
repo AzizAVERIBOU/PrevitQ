@@ -36,7 +36,7 @@ jobs:
           cache-dependency-path: requirements-lock.txt
 
       - name: Installer les dépendances
-        run: python -m pip install --require-hashes --only-binary :all: -r requirements-lock.txt
+        run: python -m pip install --require-hashes --only-binary ":all:" -r requirements-lock.txt
 
       - name: Qualité du code
         run: ruff check src tests
